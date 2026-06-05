@@ -107,6 +107,9 @@ while True:
             else:
                 print("Student ID not found.")
 
+        else :
+            print("Enter only A / U .")
+
         df.to_excel(FILE_NAME)
 
     elif option == 3:
